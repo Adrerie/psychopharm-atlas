@@ -6,6 +6,9 @@
 
 ## 维护记录
 
+- [Wave 17 Basic 档案清理与证据补全（2026-11-24）](maintenance/WAVE17-2026-11-24.md)
+- [Wave 16 临床生命周期分类修补（2026-11-13）](maintenance/WAVE16-LIFECYCLE-REPAIR-2026-11-13.md)
+
 - [历史建档计划与执行记录（2026-11-10）](maintenance/PLAN.md)
 - [Wave 16 历史计划与执行记录（2026-11-13）](maintenance/PLAN-2026-11-13.md)
 - [Wave 16 接手记录（2026-11-13）](maintenance/HANDOFF-2026-11-13.md)
