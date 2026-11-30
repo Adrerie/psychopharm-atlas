@@ -1040,7 +1040,7 @@ brexanolone 的存档页经 `dailymed/drugInfo.cfm?setid=…` 仍可读取全文
 
 56 份 basic 档案没有可检出的日文名（代码名、中方特有品种与无日本语境条目），PMDA 不支持英文名检索，故未做 PMDA 逐名查询。其余法域仍以四库 0 条为检索事实。
 
-统计与状态见 [目录索引](index.md)，方法与缺口见 [PLAN.md](../PLAN.md)。
+统计与状态见 [目录索引](index.md)，历史方法与检索缺口见 [Wave 16 计划归档](../archive/maintenance/PLAN-2026-11-13.md)。
 
 ## 6. WHO ATC/DDD 索引复核（2026-11-11）
 
