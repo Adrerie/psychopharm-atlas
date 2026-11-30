@@ -1,8 +1,6 @@
 # AGENTS.md
 
-本仓库用于精神药理学资料建档与证据分析。最近完成的任务见 [Wave 17 计划](plans/wave17_basic_cleanup/00_MASTER_PLAN.md)。执行新任务时以其明确范围为准，并沿用 [SOURCES.md](SOURCES.md)、[METHODOLOGY.md](METHODOLOGY.md)、[SCORING.md](SCORING.md)、[DISCLAIMER.md](DISCLAIMER.md) 与 [STYLE.md](STYLE.md)。历史维护记录见 [archive/](archive/README.md)。
-
-书写与审订按 [STYLE.md](STYLE.md) 执行。
+本仓库用于精神药理学资料建档与证据分析。当前维护规则以本文件及 [METHODOLOGY.md](METHODOLOGY.md)、[SCORING.md](SCORING.md)、[SOURCES.md](SOURCES.md)、[DISCLAIMER.md](DISCLAIMER.md) 和 [STYLE.md](STYLE.md) 为准。已完成阶段的计划与执行记录统一保存在 [archive/](archive/README.md)，包括 [Wave 17 归档记录](archive/maintenance/WAVE17-2026-11-24.md)。执行新任务时，以用户明确给出的范围为准。
 
 ## 证据原则
 
