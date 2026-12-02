@@ -31,7 +31,7 @@
 | `indexed` | 7 | 药物身份与分类已核实。 |
 | **合计** | **384** | 按各药物档案顶部状态字段汇总，统计基准为 2026-11-24。 |
 
-核心六组状态为 178 `reviewed`、98 `basic`、4 `indexed`。跨组主题档案为 79 `reviewed`、22 `basic`、3 `indexed`。Wave 17 处理 38 份 `basic` 档案，5 份达到 `reviewed`，33 份保持 `basic`，详见 [Wave 17 计划完成记录](../plans/wave17_basic_cleanup/00_MASTER_PLAN.md)。
+核心六组状态为 178 `reviewed`、98 `basic`、4 `indexed`。跨组主题档案为 79 `reviewed`、22 `basic`、3 `indexed`。Wave 17 处理 38 份 `basic` 档案，5 份达到 `reviewed`，33 份保持 `basic`，详见 [Wave 17 计划完成记录](../archive/maintenance/WAVE17-2026-11-24.md)。
 
 部分 `basic` 档案另有「临床现状」与「研究处置」标签，用于说明是否仍有现实人用价值及后续补证方向。这些标签不替代档案证据状态。标记为「仅保留历史档案」的条目仍可保持 `basic`，不代表已达到 `reviewed` 标准。
 
