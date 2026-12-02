@@ -33,3 +33,13 @@
 - 未发现仍指向已删除 Wave 17 计划路径的目录索引引用。
 
 本次维护保留了尚无可靠中文名称的 32 个条目。后续只有在取得可核对的通行译名或官方中文名称来源时才更新。
+
+## 保留待核实的中文名称
+
+以下 32 项在现有药物档案中没有可核对的中文名称来源，目录继续保留英文通用名与「待核实」标记。后续如取得可靠的通行译名或官方中文名称，再单独更新。
+
+- **N05A（16）**：`triflupromazine`、`chlorproethazine`、`dixyrazine`、`thiopropazate`、`acetophenazine`、`thioproperazine`、`butaperazine`、`trifluperidol`、`moperone`、`fluanisone`、`molindone`、`clopenthixol`、`sultopride`、`prothipendyl`、`mosapramine`、`xanomeline and trospium`。
+- **N05B（3）**：`gedocarnil`、`etifoxine`、`fabomotizole`。
+- **N05C（5）**：`vinbarbital`、`reposal`、`doxefazepam`、`bromisoval`、`carbromal`。
+- **N06A（5）**：`opipramol`、`dibenzepin`、`iprindole`、`quinupramine`、`brexanolone`。
+- **N06B（3）**：`pirisudanol`、`linopirdine`、`temgicoluril`。
