@@ -43,3 +43,7 @@
 - **N05C（5）**：`vinbarbital`、`reposal`、`doxefazepam`、`bromisoval`、`carbromal`。
 - **N06A（5）**：`opipramol`、`dibenzepin`、`iprindole`、`quinupramine`、`brexanolone`。
 - **N06B（3）**：`pirisudanol`、`linopirdine`、`temgicoluril`。
+
+## 远程分支
+
+本次复核时，远程仍保留 23 条非 `main` 历史分支。此前逐一比较时均未发现领先于 `main` 的独有提交；当前分支列表仍显示这些分支。当前 GitHub 连接仅提供分支读取能力，没有远程分支删除操作。删除需由仓库维护者在本地执行 `git push origin --delete <branch>`，或使用具备删除分支权限的 GitHub 入口。
